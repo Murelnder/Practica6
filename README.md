@@ -1,4 +1,4 @@
-#Práctica 6 – Visualización de Cartas en Java
+# Práctica 6 – Visualización de Cartas en Java
 
 
 Estudiante: Guillen Aviles Eduardo
